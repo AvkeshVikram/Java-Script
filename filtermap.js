@@ -86,6 +86,7 @@ const newnumber=number
 //....................reduce..................
 
 
+const totalAge=Friends.reduce((acc,item)=>acc+item.Age,0)
 
 
-
+console.log(totalAge); // output=>148
